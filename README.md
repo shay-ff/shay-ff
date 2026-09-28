@@ -1,4 +1,4 @@
-I'm **Mohammad Ali** — Backend Engineer who solves problems.
+I'm **ali** — Backend Engineer who solves problems.
 
 <div align="center">
 

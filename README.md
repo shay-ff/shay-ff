@@ -1,29 +1,42 @@
-I'm **ali** — Backend Engineer who solves problems.
+<pre>
+                         General Commands Manual                 
 
-<div align="center">
+<b>NAME</b>
+       ali - backend engineer who solves problems
 
-[![Profile Views](https://komarev.com/ghpvc/?username=shay-ff&style=flat-square&color=2962FF&label=Profile+Views)](https://github.com/shay-ff)
+<b>SYNOPSIS</b>
+       <b>ali</b> [<b>--deep-work</b>] [<b>--no-meetings</b>] [<b>-v</b>] <i>problem</i>
 
-<div align="center">
+<b>DESCRIPTION</b>
+       I turn vague requirements into small, boring, correct programs.
+       Boring is the feature.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohmmd-ali)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tomohmmdali@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=LeetCode&logoColor=white)](https://leetcode.com/whiff/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/mohmmdali)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=CodeChef&logoColor=white)](https://www.codechef.com/users/frissky9)
-[![AtCoder](https://img.shields.io/badge/AtCoder-0F9D58?style=flat-square&logo=atcoder&logoColor=white)](https://atcoder.jp/users/frissky)
+<b>OPTIONS</b>
+       <b>--no-meetings</b>
+              Exit status 0 if the meeting could have been an email.
 
-</div>
+       <b>-v</b>, <b>--verbose</b>
+              Explain the solution, including the three that failed first.
 
-<div align="center">
+<b>ENVIRONMENT</b>
+       EDITOR   whatever is already open
+       LANG     Python, Go, C++, and whatever the problem demands
 
-"And now we have the fad of making all sorts of systems and components "intelligent" or "smart". It often boils down to designing a woolly man-machine interface that makes the machine as unlike a computer as possible: the computer's greatest strength — the efficient embodiment of a formal system — has to be disguised at great cost. So much for anthropomorphism. (This morning I declined to write a popular article about the question "Can machines think?" I told the editor that I thought the question as ill-posed and uninteresting as the question "Can submarines swim?" But the editor, being a social scientist, was unmoved: he thought the latter a very interesting question too.)"
+<b>FILES</b>
+       ~/.plan          things I intend to learn
+       ~/projects/      things I intend to finish
 
- — Edward W. Dijkstra
-</div>
+<b>EXIT STATUS</b>
+       0      Problem solved.
+       1      Problem not solved yet; see <b>BUGS</b>.
 
+<b>BUGS</b>
+       Occasionally solves a different problem than the one reported, but
+       usually a more interesting one.
 
+<b>SEE ALSO</b>
+       <a href="https://leetcode.com/whiff/">leetcode(1)</a>, <a href="https://codeforces.com/profile/mohmmdali">codeforces(1)</a>, <a href="https://www.codechef.com/users/frissky9">codechef(1)</a>, <a href="https://atcoder.jp/users/frissky">atcoder(1)</a>, <a href="https://www.linkedin.com/in/mohmmd-ali">linkedin(7)</a>
 
-<br><br>
-
-<div align="left"> Thanks for stopping by! </div>
+<b>AUTHOR</b>
+       Ali &lt;<a href="mailto:tomohmmdali@gmail.com">tomohmmdali@gmail.com</a>&gt;
+</pre>

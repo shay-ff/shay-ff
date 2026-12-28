@@ -18,6 +18,6 @@ ELSEWHERE
     <a href="https://github.com/shay-ff">github(1)</a>
     <a href="https://www.linkedin.com/in/mohmmd-ali">linkedin(1)</a>
 
-AUTHOR
+CONTACT
     Ali &lt;<a href="mailto:tomohmmdali@gmail.com">tomohmmdali@gmail.com</a>&gt;
 </pre>
